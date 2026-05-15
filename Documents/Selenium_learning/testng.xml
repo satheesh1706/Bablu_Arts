@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd"><suite name="All Test Suite"><test verbose="2" preserve-order="true" name="C:/Users/Admin/Documents/Selenium_learning/src/test/java/Practice_selenium/Annotations_Test.java"><classes><class name="Practice_selenium.Annotations_Test"><methods><include name="login"/><include name="log"/></methods></class></classes></test></suite>
